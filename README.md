@@ -74,7 +74,7 @@ The system is divided into the following modules:
 
 ## Simulation Result
 
-![Simulation Output](simulation_waveform.png)
+![Simulation Output](waveform.png)
 
 The waveform shows that the transmitted data (`data_in`) matches the received data (`data_out`), confirming correct UART operation.
 
